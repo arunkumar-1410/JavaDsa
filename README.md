@@ -22,3 +22,27 @@ I will be sharing my understanding, approaches, and solutions to problems I solv
 ## Goal
 
 My goal is to build strong DSA fundamentals, improve my problem-solving skills, and prepare myself for coding interviews and software engineering opportunities.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+<!---LeetCode Topics End-->
