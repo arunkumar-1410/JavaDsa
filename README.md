@@ -45,4 +45,8 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0175-combine-two-tables](https://github.com/arunkumar-1410/JavaDsa/tree/main/0175-combine-two-tables/) | Easy |
 <!---LeetCode Topics End-->
