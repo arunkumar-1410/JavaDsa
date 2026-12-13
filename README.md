@@ -50,4 +50,8 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/arunkumar-1410/JavaDsa/tree/main/0175-combine-two-tables/) | Easy |
 | [0183-customers-who-never-order](https://github.com/arunkumar-1410/JavaDsa/tree/main/0183-customers-who-never-order/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/arunkumar-1410/JavaDsa/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 <!---LeetCode Topics End-->
