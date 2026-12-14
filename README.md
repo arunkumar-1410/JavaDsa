@@ -28,10 +28,12 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
