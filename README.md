@@ -56,4 +56,12 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/arunkumar-1410/JavaDsa/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/arunkumar-1410/JavaDsa/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/arunkumar-1410/JavaDsa/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
