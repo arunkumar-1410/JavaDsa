@@ -52,6 +52,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/arunkumar-1410/JavaDsa/tree/main/0175-combine-two-tables/) | Easy |
 | [0183-customers-who-never-order](https://github.com/arunkumar-1410/JavaDsa/tree/main/0183-customers-who-never-order/) | Easy |
+| [1683-invalid-tweets](https://github.com/arunkumar-1410/JavaDsa/tree/main/1683-invalid-tweets/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
