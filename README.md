@@ -58,6 +58,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | [0183-customers-who-never-order](https://github.com/arunkumar-1410/JavaDsa/tree/main/0183-customers-who-never-order/) | Easy |
 | [0577-employee-bonus](https://github.com/arunkumar-1410/JavaDsa/tree/main/0577-employee-bonus/) | Easy |
 | [0620-not-boring-movies](https://github.com/arunkumar-1410/JavaDsa/tree/main/0620-not-boring-movies/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/arunkumar-1410/JavaDsa/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1148-article-views-i](https://github.com/arunkumar-1410/JavaDsa/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/arunkumar-1410/JavaDsa/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/arunkumar-1410/JavaDsa/tree/main/1683-invalid-tweets/) | Easy |
