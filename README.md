@@ -36,10 +36,12 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+| [0392-is-subsequence](https://github.com/arunkumar-1410/JavaDsa/tree/main/0392-is-subsequence/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+| [0392-is-subsequence](https://github.com/arunkumar-1410/JavaDsa/tree/main/0392-is-subsequence/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +62,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0392-is-subsequence](https://github.com/arunkumar-1410/JavaDsa/tree/main/0392-is-subsequence/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/arunkumar-1410/JavaDsa/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
