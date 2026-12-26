@@ -30,6 +30,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+| [1207-unique-number-of-occurrences](https://github.com/arunkumar-1410/JavaDsa/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -75,6 +76,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1207-unique-number-of-occurrences](https://github.com/arunkumar-1410/JavaDsa/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
