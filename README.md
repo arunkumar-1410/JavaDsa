@@ -30,6 +30,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -68,4 +69,16 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/arunkumar-1410/JavaDsa/tree/main/0278-first-bad-version/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
