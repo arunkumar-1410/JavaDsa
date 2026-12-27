@@ -69,6 +69,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0392-is-subsequence](https://github.com/arunkumar-1410/JavaDsa/tree/main/0392-is-subsequence/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/arunkumar-1410/JavaDsa/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/arunkumar-1410/JavaDsa/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,4 +91,9 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/arunkumar-1410/JavaDsa/tree/main/3894-traffic-signal-color/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/arunkumar-1410/JavaDsa/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
