@@ -30,6 +30,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 | ------- | ------- |
 | [0027-remove-element](https://github.com/arunkumar-1410/JavaDsa/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/arunkumar-1410/JavaDsa/tree/main/0042-trapping-rain-water/) | Hard |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/arunkumar-1410/JavaDsa/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
@@ -74,6 +75,7 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/arunkumar-1410/JavaDsa/tree/main/0278-first-bad-version/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
@@ -82,11 +84,13 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/arunkumar-1410/JavaDsa/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/arunkumar-1410/JavaDsa/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -96,5 +100,10 @@ My goal is to build strong DSA fundamentals, improve my problem-solving skills, 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 | [3894-traffic-signal-color](https://github.com/arunkumar-1410/JavaDsa/tree/main/3894-traffic-signal-color/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/arunkumar-1410/JavaDsa/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
